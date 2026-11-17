@@ -7,7 +7,7 @@ Wrapper class for the ANARCII antibody numbering tool.
 
 ANARCII numbers antibody, TCR, and other immune receptor sequences. Given an input PDB structure it renumbers it (IMGT scheme by default) and writes the renumbered PDB structure.
 
-Nextflow adapter of the [Anarcii](https://biobb-haddock.readthedocs.io/en/latest/utils.html#module-utils.biobb_anarcii) building block of [biobb_haddock](https://github.com/bioexcel/biobb_haddock) 5.3.2.
+Nextflow adapter of the [Anarcii](https://biobb-haddock.readthedocs.io/en/latest/utils.html#module-utils.biobb_anarcii) building block of [biobb_haddock](https://github.com/bioexcel/biobb_haddock) 5.3.3.
 
 ## Get started
 

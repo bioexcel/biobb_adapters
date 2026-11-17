@@ -12,7 +12,7 @@ baseCommand: biobb_anarcii
 
 hints:
   DockerRequirement:
-    dockerPull: quay.io/biocontainers/biobb_haddock:5.3.2--pyh106432d_0
+    dockerPull: quay.io/biocontainers/biobb_haddock:5.3.3--pyh106432d_0
 
 inputs:
   input_pdb_path:
