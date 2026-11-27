@@ -11,8 +11,8 @@ process BIOBB_VS_FPOCKET_SELECT {
 
     conda 'bioconda::biobb_vs=5.3.0'
     container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
-        ? 'https://depot.galaxyproject.org/singularity/biobb_vs:5.3.0--pyhdfd78af_0'
-        : 'quay.io/biocontainers/biobb_vs:5.3.0--pyhdfd78af_0'}"
+        ? 'https://depot.galaxyproject.org/singularity/biobb_vs:5.3.0--pyhdfd78af_1'
+        : 'quay.io/biocontainers/biobb_vs:5.3.0--pyhdfd78af_1'}"
 
     input:
     tuple val(meta),
